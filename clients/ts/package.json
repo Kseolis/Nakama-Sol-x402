@@ -10,7 +10,7 @@
     "smoke:top-up": "ts-node scripts/05-top-up.ts"
   },
   "dependencies": {
-    "@anchor-lang/core": "^1.0.1",
+    "@anchor-lang/core": "^1.1.2",
     "@solana/spl-token": "^0.4.9",
     "@solana/web3.js": "^1.95.0",
     "bn.js": "^5.2.1"
